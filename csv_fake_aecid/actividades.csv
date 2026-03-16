@@ -1,0 +1,101 @@
+actividad_id,titulo,ambito_id,subambito_id,pais_id,ciudad,modalidad,fecha_inicio,fecha_fin,espacio_sede,descripcion_breve
+ACT-0001,Ciclo de artes vivas,2,201,5,Guadalajara,Presencial,2024-10-12,2024-10-13,Museo de Arte Contemporáneo,
+ACT-0002,Festival de músicas iberoamericanas,3,301,3,Antofagasta,Virtual,2025-07-06,2025-07-11,,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0003,Muestra de documental iberoamericano,5,501,3,Concepción,Presencial,2026-12-22,2026-12-23,Centro de Innovación Cultural,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0004,Ciclo de artes vivas,2,202,6,Trujillo,Virtual,2026-08-14,2026-08-15,,
+ACT-0005,Ciclo de artes vivas,2,201,2,São Paulo,Hibrida,2025-04-26,2025-04-30,Museo de Arte Contemporáneo,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0006,Muestra de documental iberoamericano,5,501,2,Salvador,Virtual,2024-03-31,2024-04-01,,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0007,Residencia de danza y movimiento,2,202,6,Trujillo,Hibrida,2025-11-09,2025-11-10,Museo de Arte Contemporáneo,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0008,Ciclo de cine contemporáneo español,5,502,2,Río de Janeiro,Hibrida,2025-09-27,2025-09-29,Auditorio Municipal,
+ACT-0009,Exposición de fotografía documental,4,401,7,Paysandú,Virtual,2026-08-12,2026-08-16,,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0010,Concierto de nuevas sonoridades,3,301,3,Antofagasta,Hibrida,2024-08-22,2024-08-27,Auditorio Municipal,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0011,Feria del libro y mediación lectora,6,602,6,Cusco,Hibrida,2025-07-19,2025-07-24,Centro Cultural de España,
+ACT-0012,Concierto de nuevas sonoridades,3,302,2,São Paulo,Hibrida,2025-08-05,2025-08-09,Filmoteca Regional,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0013,Exposición de fotografía documental,4,402,2,Río de Janeiro,Hibrida,2024-11-01,2024-11-04,Biblioteca Nacional,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0014,Taller de innovación y narrativas interactivas,7,701,9,Loja,Virtual,2024-04-21,2024-04-23,,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0015,Seminario de pensamiento contemporáneo,8,802,6,Cusco,Hibrida,2026-02-11,2026-02-15,Centro de Innovación Cultural,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0016,Encuentro de tecnología creativa,7,701,3,Valparaíso,Presencial,2026-02-22,2026-02-27,Auditorio Municipal,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0017,Encuentro de creación audiovisual,5,502,7,Salto,Presencial,2024-09-27,2024-10-02,Centro de Innovación Cultural,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0018,Muestra de documental iberoamericano,5,501,6,Arequipa,Virtual,2026-06-29,2026-07-01,,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0019,Foro de educación y ciudadanía,8,801,10,La Paz,Hibrida,2026-12-03,2026-12-06,Filmoteca Regional,
+ACT-0020,Taller de innovación y narrativas interactivas,7,701,5,Monterrey,Virtual,2024-07-31,2024-08-05,,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0021,Ciclo de artes vivas,2,202,7,Montevideo,Virtual,2026-09-23,2026-09-28,,
+ACT-0022,Muestra de teatro contemporáneo,2,201,9,Guayaquil,Virtual,2025-12-20,2025-12-22,,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0023,Jornadas de investigación y cultura,8,801,6,Cusco,Virtual,2026-03-04,2026-03-08,,
+ACT-0024,Encuentro de narrativa contemporánea,6,601,8,Ciudad del Este,Hibrida,2026-07-08,2026-07-10,Auditorio Municipal,"Proyecto con vocación de continuidad, documentación y proyección internacional."
+ACT-0025,Seminario de pensamiento contemporáneo,8,802,10,La Paz,Presencial,2024-02-08,2024-02-11,Auditorio Municipal,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0026,Seminario de pensamiento contemporáneo,8,802,3,Valparaíso,Presencial,2026-07-26,2026-07-27,Teatro Principal,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0027,Laboratorio de cultura digital,7,702,9,Guayaquil,Presencial,2024-10-19,2024-10-24,Filmoteca Regional,
+ACT-0028,Seminario de pensamiento contemporáneo,8,801,6,Cusco,Virtual,2024-09-22,2024-09-27,,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0029,Seminario de arquitectura social,1,102,9,Cuenca,Hibrida,2025-09-10,2025-09-14,Auditorio Municipal,"Proyecto con vocación de continuidad, documentación y proyección internacional."
+ACT-0030,Foro de educación y ciudadanía,8,802,9,Quito,Presencial,2026-06-01,2026-06-03,Teatro Principal,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0031,Encuentro de patrimonio iberoamericano,1,102,5,Guadalajara,Hibrida,2024-04-15,2024-04-20,Filmoteca Regional,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0032,Encuentro de tecnología creativa,7,702,3,Concepción,Presencial,2025-08-12,2025-08-13,Centro de Innovación Cultural,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0033,Jornadas de investigación y cultura,8,801,9,Loja,Virtual,2025-01-29,2025-01-30,,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0034,Seminario de pensamiento contemporáneo,8,801,4,Bogotá,Hibrida,2026-07-03,2026-07-08,Centro de Innovación Cultural,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0035,Laboratorio de diseño sostenible,1,102,8,Villarrica,Hibrida,2026-02-15,2026-02-17,Auditorio Municipal,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0036,Residencia de artes visuales,4,402,3,Antofagasta,Presencial,2026-04-25,2026-04-29,Biblioteca Nacional,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0037,Exposición de fotografía documental,4,401,1,Rosario,Hibrida,2026-05-05,2026-05-08,Biblioteca Nacional,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0038,Feria del libro y mediación lectora,6,602,7,Montevideo,Virtual,2026-04-11,2026-04-15,,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0039,Encuentro de narrativa contemporánea,6,601,2,Salvador,Presencial,2024-06-04,2024-06-07,Casa de la Cultura,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0040,Residencia de artes visuales,4,401,7,Salto,Presencial,2025-07-04,2025-07-07,Teatro Principal,
+ACT-0041,Encuentro de tecnología creativa,7,702,3,Concepción,Presencial,2025-06-01,2025-06-03,Casa de la Cultura,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0042,Encuentro de creación audiovisual,5,501,2,São Paulo,Virtual,2024-08-11,2024-08-13,,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0043,Encuentro de tecnología creativa,7,702,3,Antofagasta,Hibrida,2024-12-20,2024-12-25,Biblioteca Nacional,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0044,Taller de innovación y narrativas interactivas,7,701,10,Santa Cruz,Presencial,2025-02-27,2025-02-28,Centro de Innovación Cultural,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0045,Laboratorio de diseño sostenible,1,101,2,Salvador,Presencial,2024-09-11,2024-09-13,Filmoteca Regional,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0046,Exposición de fotografía documental,4,401,7,Paysandú,Presencial,2024-06-26,2024-06-27,Biblioteca Nacional,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0047,Taller de composición y escena,3,302,2,Brasilia,Presencial,2026-11-13,2026-11-15,Biblioteca Nacional,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0048,Taller de composición y escena,3,301,1,Mendoza,Presencial,2025-10-21,2025-10-23,Casa de la Cultura,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0049,Feria del libro y mediación lectora,6,602,2,São Paulo,Hibrida,2024-09-30,2024-10-04,Museo de Arte Contemporáneo,
+ACT-0050,Muestra de prácticas curatoriales,4,401,4,Cartagena,Virtual,2024-06-21,2024-06-26,,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0051,Ciclo de cine contemporáneo español,5,501,8,Ciudad del Este,Hibrida,2025-04-21,2025-04-23,Museo de Arte Contemporáneo,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0052,Muestra de prácticas curatoriales,4,401,7,Punta del Este,Hibrida,2025-08-26,2025-08-28,Biblioteca Nacional,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0053,Residencia de danza y movimiento,2,202,3,Antofagasta,Presencial,2024-06-02,2024-06-07,Museo de Arte Contemporáneo,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0054,Encuentro de creación audiovisual,5,501,5,Ciudad de México,Presencial,2024-07-17,2024-07-18,Centro de Innovación Cultural,"Proyecto con vocación de continuidad, documentación y proyección internacional."
+ACT-0055,Foro de educación y ciudadanía,8,802,1,Córdoba,Virtual,2026-04-05,2026-04-07,,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0056,Seminario de pensamiento contemporáneo,8,802,2,São Paulo,Presencial,2026-02-01,2026-02-05,Filmoteca Regional,"Proyecto con vocación de continuidad, documentación y proyección internacional."
+ACT-0057,Encuentro de creación audiovisual,5,502,4,Medellín,Hibrida,2025-05-07,2025-05-08,Casa de la Cultura,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0058,Encuentro de narrativa contemporánea,6,602,10,Sucre,Presencial,2025-10-09,2025-10-11,Museo de Arte Contemporáneo,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0059,Residencia de artes visuales,4,401,4,Bogotá,Hibrida,2026-10-30,2026-11-01,Museo de Arte Contemporáneo,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0060,Jornadas de investigación y cultura,8,801,2,São Paulo,Hibrida,2024-07-26,2024-07-29,Auditorio Municipal,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0061,Encuentro de narrativa contemporánea,6,601,9,Guayaquil,Hibrida,2025-11-23,2025-11-28,Museo de Arte Contemporáneo,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0062,Jornadas de investigación y cultura,8,802,8,Asunción,Presencial,2025-03-30,2025-03-31,Centro de Innovación Cultural,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0063,Feria del libro y mediación lectora,6,602,8,Encarnación,Presencial,2026-04-25,2026-04-30,Teatro Principal,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0064,Festival de poesía y traducción,6,601,4,Cali,Virtual,2024-12-29,2024-12-30,,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0065,Residencia de danza y movimiento,2,202,5,Monterrey,Presencial,2026-11-24,2026-11-27,Filmoteca Regional,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0066,Exposición de fotografía documental,4,401,7,Punta del Este,Hibrida,2024-10-22,2024-10-25,Centro de Innovación Cultural,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0067,Encuentro de narrativa contemporánea,6,601,6,Trujillo,Virtual,2026-07-01,2026-07-04,,"Proyecto con vocación de continuidad, documentación y proyección internacional."
+ACT-0068,Feria del libro y mediación lectora,6,602,8,Villarrica,Presencial,2024-03-22,2024-03-25,Museo de Arte Contemporáneo,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0069,Laboratorio de diseño sostenible,1,101,1,Córdoba,Virtual,2025-01-03,2025-01-08,,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0070,Residencia de danza y movimiento,2,202,3,Concepción,Virtual,2025-04-21,2025-04-22,,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0071,Seminario de pensamiento contemporáneo,8,802,2,São Paulo,Virtual,2025-03-30,2025-04-02,,
+ACT-0072,Ciclo de artes vivas,2,202,6,Lima,Hibrida,2025-06-11,2025-06-16,Teatro Principal,"Proyecto con vocación de continuidad, documentación y proyección internacional."
+ACT-0073,Encuentro de patrimonio iberoamericano,1,102,6,Cusco,Virtual,2025-07-16,2025-07-20,,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0074,Feria del libro y mediación lectora,6,602,5,Monterrey,Hibrida,2024-04-07,2024-04-11,Museo de Arte Contemporáneo,
+ACT-0075,Foro de educación y ciudadanía,8,802,3,Valparaíso,Presencial,2024-09-13,2024-09-15,Teatro Principal,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0076,Concierto de nuevas sonoridades,3,302,5,Puebla,Hibrida,2024-01-18,2024-01-22,Filmoteca Regional,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0077,Seminario de pensamiento contemporáneo,8,802,8,Asunción,Virtual,2024-06-13,2024-06-15,,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0078,Festival de poesía y traducción,6,601,1,Rosario,Hibrida,2024-11-11,2024-11-16,Museo de Arte Contemporáneo,"Proyecto con vocación de continuidad, documentación y proyección internacional."
+ACT-0079,Festival de músicas iberoamericanas,3,301,1,Córdoba,Presencial,2026-09-21,2026-09-23,Museo de Arte Contemporáneo,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0080,Foro de educación y ciudadanía,8,802,6,Cusco,Virtual,2026-04-24,2026-04-28,,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0081,Encuentro de tecnología creativa,7,702,2,Río de Janeiro,Hibrida,2024-01-24,2024-01-28,Centro Cultural de España,
+ACT-0082,Laboratorio de diseño sostenible,1,102,3,Concepción,Hibrida,2026-06-24,2026-06-29,Biblioteca Nacional,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0083,Taller de composición y escena,3,301,9,Loja,Hibrida,2024-02-14,2024-02-15,Auditorio Municipal,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0084,Taller de composición y escena,3,301,6,Trujillo,Virtual,2025-09-13,2025-09-17,,Acción cultural con participación de agentes locales e instituciones colaboradoras.
+ACT-0085,Foro de educación y ciudadanía,8,802,1,Córdoba,Hibrida,2026-03-21,2026-03-22,Casa de la Cultura,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0086,Encuentro de creación audiovisual,5,502,5,Guadalajara,Presencial,2024-09-26,2024-09-28,Centro Cultural de España,
+ACT-0087,Muestra de teatro contemporáneo,2,202,6,Trujillo,Hibrida,2025-03-05,2025-03-07,Centro Cultural de España,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0088,Taller de composición y escena,3,302,3,Antofagasta,Hibrida,2025-11-17,2025-11-21,Casa de la Cultura,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0089,Muestra de teatro contemporáneo,2,201,4,Bogotá,Virtual,2026-03-04,2026-03-09,,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0090,Foro de educación y ciudadanía,8,802,5,Monterrey,Presencial,2026-12-28,2026-12-29,Filmoteca Regional,
+ACT-0091,Laboratorio de cultura digital,7,702,9,Guayaquil,Presencial,2024-06-08,2024-06-13,Filmoteca Regional,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0092,Laboratorio de cultura digital,7,702,7,Paysandú,Virtual,2026-06-10,2026-06-15,,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0093,Ciclo de artes vivas,2,201,4,Cartagena,Hibrida,2024-06-08,2024-06-13,Teatro Principal,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0094,Taller de composición y escena,3,302,7,Paysandú,Presencial,2026-06-20,2026-06-22,Auditorio Municipal,
+ACT-0095,Encuentro de creación audiovisual,5,502,4,Bogotá,Presencial,2024-07-07,2024-07-08,Auditorio Municipal,Actividad orientada a la cooperación cultural y al intercambio profesional.
+ACT-0096,Muestra de documental iberoamericano,5,502,1,Mendoza,Presencial,2024-01-02,2024-01-03,Casa de la Cultura,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0097,Seminario de pensamiento contemporáneo,8,801,1,Rosario,Presencial,2025-11-22,2025-11-23,Casa de la Cultura,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0098,Laboratorio de cultura digital,7,701,1,Mendoza,Presencial,2024-01-14,2024-01-15,Biblioteca Nacional,"Actividad híbrida con componentes de exhibición, diálogo y formación de públicos."
+ACT-0099,Encuentro de patrimonio iberoamericano,1,101,3,Santiago,Virtual,2026-11-20,2026-11-21,,"Programa con enfoque en mediación, visibilidad y fortalecimiento de redes."
+ACT-0100,Foro de educación y ciudadanía,8,801,10,Sucre,Virtual,2025-07-25,2025-07-26,,"Proyecto con vocación de continuidad, documentación y proyección internacional."

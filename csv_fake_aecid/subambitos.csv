@@ -1,0 +1,17 @@
+subambito_id,ambito_id,nombre_subambito
+101,1,Patrimonio arquitectónico
+102,1,Diseño contemporáneo
+201,2,Teatro
+202,2,Danza
+301,3,Música clásica
+302,3,Músicas urbanas
+401,4,Fotografía
+402,4,Artes plásticas
+501,5,Documental
+502,5,Cortometraje
+601,6,Poesía
+602,6,Narrativa
+701,7,Cultura digital
+702,7,Tecnología creativa
+801,8,Investigación
+802,8,Pensamiento contemporáneo
